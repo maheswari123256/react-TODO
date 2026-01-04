@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Center everything on the page */
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  font-family: Arial, sans-serif;
+}
+
+/* Todo card */
+.Todo {
+  display: flex;
+  flex-direction: column;
+  width: 400px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.Todo h2 {
+  color: red;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Input field */
+.Todo input {
+  border-radius: 20px;
+  width: 100%;
+  height: 35px;
+  text-align: center;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 16px;
+  margin-bottom: 10px;
+  transition: all 0.3s ease;
+}
+
+.Todo input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.Addbutton {
+  width: 100%;
+  height: 35px;
+  border-radius: 20px;
+  background-color: #007bff;
+  color: white;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.Addbutton:hover{
+   background-color: #0056b3;
+  transform: scale(1.05);
+}
+.Todo ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+.Todo li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  font-size: 16px;
+}
+
+.Todo li button {
+  padding: 2px 8px;
+  border: none;
+  border-radius: 5px;
+  background-color: red;
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.Todo li button:hover {
+  background-color: darkred;
+}
+@media (max-width: 500px) {
+  .Todo {
+    width: 90%; /* Make card smaller on mobile */
+    padding: 15px;
+  }
+
+  .Todo input,
+  .Addbutton {
+    width: 100%; /* Input and button fill card width */
+    font-size: 14px;
+    height: 30px;
+  }
+
+  .Todo h2 {
+    font-size: 20px;
+  }
+
+  .Todo li {
+    font-size: 14px;
+  }
+}
